@@ -12,3 +12,8 @@
 | Hot poll with no work filter | Cost explosion | Early-exit triage; longer interval |
 | Jump to L3 week one | Untrusted gate | Report-only until dogfooded |
 | One mega-prompt instead of loop design | Brittle, not repeatable | Whiteboard Five + contract |
+| Webhook → model (no inbox) | Lost/duplicate runs | Durable inbox + one worker |
+| Always-on without per-run ceiling | Cost spiral across sessions | Same budgets inside each run |
+| Notify on every tool step | User noise | Outbox outcomes only; quiet default |
+| Secrets in agent-visible env | Credential leak | Credential proxy outside agent |
+| Full copy of CRM into memory | Stale + bloated context | Pointers; look up live |
